@@ -1,0 +1,26 @@
+{
+  "theme": "obsidian",
+  "excalidrawTheme": "dark",
+  "exportSettings": {
+    "exportBackground": true,
+    "exportWithTheme": true,
+    "exportScale": 1,
+    "exportPadding": 10
+  },
+  "defaultPenMode": "draw",
+  "defaultFont": "Virgil",
+  "gridSize": 20,
+  "zoomStep": 0.2,
+  "maxZoom": 4,
+  "minZoom": 0.1,
+  "shapeLocking": false,
+  "exportFileType": "png",
+  "exportTransparent": false,
+  "compatibilityMode": false,
+  "fontFamily": "Virgil",
+  "useMarkdownLinks": true,
+  "linkPrefix": "",
+  "linkSuffix": "",
+  "frameNameTemplate": "{{name}}",
+  "textMode": "markdown"
+}

@@ -1,0 +1,44 @@
+{
+  "daily": {
+    "enabled": true,
+    "folder": "Daily Notes",
+    "template": "Templates/Daily Note.md",
+    "format": "YYYY-MM-DD",
+    "dateFormat": "YYYY-MM-DD",
+    "timeFormat": "HH:mm",
+    "nameFormat": "YYYY-MM-DD",
+    "startAt": 0,
+    "endAt": 24,
+    "openOnCreate": true,
+    "openAtStart": true
+  },
+  "weekly": {
+    "enabled": true,
+    "folder": "Daily Notes/Weekly",
+    "template": "Templates/Weekly Review.md",
+    "format": "YYYY-[W]WW",
+    "dateFormat": "YYYY-[W]WW",
+    "startAt": 0,
+    "endAt": 24,
+    "openOnCreate": true
+  },
+  "monthly": {
+    "enabled": true,
+    "folder": "Daily Notes/Monthly",
+    "template": "",
+    "format": "YYYY-MM",
+    "dateFormat": "YYYY-MM"
+  },
+  "quarterly": {
+    "enabled": false,
+    "folder": "",
+    "template": "",
+    "format": "YYYY-[Q]Q"
+  },
+  "yearly": {
+    "enabled": false,
+    "folder": "",
+    "template": "",
+    "format": "YYYY"
+  }
+}

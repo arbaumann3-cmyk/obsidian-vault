@@ -1,0 +1,13 @@
+{
+  "folder": "Daily Notes",
+  "template": "Templates/Daily Note.md",
+  "format": "YYYY-MM-DD",
+  "dateFormat": "YYYY-MM-DD",
+  "timeFormat": "HH:mm",
+  "newFileLocation": "folder",
+  "newFileFolderPath": "Daily Notes",
+  "openOnCreate": true,
+  "openAtStart": true,
+  "confirmBeforeDelete": true,
+  "showInRibbon": true
+}

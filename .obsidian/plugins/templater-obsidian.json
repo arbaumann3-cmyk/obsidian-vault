@@ -1,0 +1,14 @@
+{
+  "folder": "Templates",
+  "triggerOnFileCreation": true,
+  "enableSystemCommands": true,
+  "templateFileName": "Daily Note.md",
+  "dateFormat": "YYYY-MM-DD",
+  "timeFormat": "HH:mm",
+  "syntaxHighlighting": true,
+  "templateFolderLocation": "Templates",
+  "enableFolderTemplates": true,
+  "folderTemplates": {
+    "01 Projects": "Project MOC.md"
+  }
+}

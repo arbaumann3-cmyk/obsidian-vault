@@ -1,0 +1,20 @@
+{
+  "autoCommitOnSave": false,
+  "commitMessageTemplate": "Obsidian: {{date}} - {{files}}",
+  "autoPullOnStartup": false,
+  "autoPushOnCommit": false,
+  "branch": "main",
+  "commitIntervalMinutes": 60,
+  "disablePush": false,
+  "disablePopups": false,
+  "enableAutoBackup": true,
+  "excludePatterns": [
+    ".obsidian/workspace*",
+    ".obsidian/cache",
+    ".trash"
+  ],
+  "gitPath": "git",
+  "shortCommitMessage": true,
+  "submoduleSupport": false,
+  "vaultPath": "."
+}

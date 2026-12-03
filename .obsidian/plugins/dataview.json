@@ -1,0 +1,13 @@
+{
+  "enableJavaScript": true,
+  "enableInlineQueries": true,
+  "prettyDates": true,
+  "dateFormat": "YYYY-MM-DD",
+  "timeFormat": "HH:mm",
+  "defaultDateFormat": "YYYY-MM-DD",
+  "defaultTimeFormat": "HH:mm",
+  "indexing": {
+    "maxPages": 10000,
+    "debounceMs": 500
+  }
+}

@@ -1,0 +1,39 @@
+---
+type: kanban-board
+tags: [kanban, projects, workflow]
+created: 2026-12-03
+---
+
+# 📋 Projects Kanban
+
+## Backlog
+- [ ] MLB Tracker: Pitches.db retention policy
+- [ ] VizCast+: Premium visual polish (dark theme, motion)
+- [ ] Trading System: Broker account setup (IBKR/Alpaca/Tradier)
+- [ ] F1 Racing: eGPU procurement (Black Friday)
+- [ ] Jarvis Voice Stack: Wyoming bridge stability
+- [ ] Phone JARVIS: Fire TV pairing (AP isolation)
+
+## Ready
+- [ ] GT7 Automation: DS4 paired, path unblocked
+- [ ] Presence Dimmer: v13 stable, calibration saved
+
+## In Progress
+- [ ] MLB Tracker: Two-game video/multiview (deferred)
+- [ ] VizCast+: Chrome --app launch integration
+- [ ] Trading System: Data subscription evaluation
+- [ ] F1 Racing: Tyre map premium visuals
+- [ ] Jarvis Home Hub: ProDesk 600 G6 + RTX 3080 procurement
+
+## Review
+- [ ] Spa Track Reconstruction: 15/15 validation (DONE)
+- [ ] TrackMania Spa: 2096 blocks validated (DONE)
+
+## Done
+- [x] MLB Tracker: 4 bugs fixed, 67/67 tests pass
+- [x] VizCast+: 215 tests pass, 3 layout failures fixed
+- [x] Trading System: Paper backtest 37.9%, Sharpe 0.26
+- [x] Presence Dimmer: v13 working, ToggleDimmer.bat on Desktop
+- [x] GT7 Automation: DS4 paired via Bluetooth
+- [x] Spa Reconstruction: FIA Licence 20, 7.004km verified
+- [x] TrackMania Spa: TM2020 map compiles, 12/12 corner tests

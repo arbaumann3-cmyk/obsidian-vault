@@ -1,0 +1,32 @@
+{
+  "defaultBoard": "Projects",
+  "boards": [
+    {
+      "name": "Projects",
+      "columns": [
+        { "name": "Backlog", "limit": 0 },
+        { "name": "Ready", "limit": 0 },
+        { "name": "In Progress", "limit": 3 },
+        { "name": "Review", "limit": 0 },
+        { "name": "Done", "limit": 0 }
+      ],
+      "tags": [],
+      "color": "blue"
+    },
+    {
+      "name": "Learning",
+      "columns": [
+        { "name": "To Learn", "limit": 0 },
+        { "name": "In Progress", "limit": 2 },
+        { "name": "Practicing", "limit": 0 },
+        { "name": "Mastered", "limit": 0 }
+      ],
+      "tags": ["learning"],
+      "color": "green"
+    }
+  ],
+  "newCardPosition": "top",
+  "markdownLinks": true,
+  "showTags": true,
+  "enableDragAndDrop": true
+}

@@ -1,0 +1,13 @@
+{
+  "templater-obsidian": true,
+  "dataview": true,
+  "obsidian-calendar-plugin": true,
+  "periodic-notes": true,
+  "obsidian-git": true,
+  "obsidian-kanban": true,
+  "advanced-tables-obsidian": true,
+  "obsidian-excalidraw-plugin": true,
+  "obsidian-style-settings": true,
+  "obsidian-minimal-theme-settings": false,
+  "tldraw": false
+}

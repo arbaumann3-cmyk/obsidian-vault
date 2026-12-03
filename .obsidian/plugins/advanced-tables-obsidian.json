@@ -1,0 +1,11 @@
+{
+  "enableTableFormatter": true,
+  "formatOnSave": true,
+  "enableTableNavigation": true,
+  "enableColumnResizing": true,
+  "enableColumnMoving": true,
+  "enableRowSorting": true,
+  "enableRowMoving": true,
+  "defaultAlignment": "left",
+  "csvDelimiter": ","
+}
