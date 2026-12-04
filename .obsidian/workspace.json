@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "a97e7417cb986367",
+        "id": "c1fee2a2d3e95500",
         "type": "tabs",
         "children": [
           {
-            "id": "5ad41e9141079ad0",
+            "id": "0cfab1e16f93144d",
             "type": "leaf",
             "state": {
               "type": "empty",
@@ -169,8 +169,9 @@
       "bases:Create new base": false
     }
   },
-  "active": "5ad41e9141079ad0",
+  "active": "0cfab1e16f93144d",
   "lastOpenFiles": [
+    "01 Projects/Phone JARVIS Assistant/Phone JARVIS Assistant.md",
     "HERMES_CONTEXT.md",
     "01 Projects/Hermes Multi-Agent Terminal/Hermes Multi-Agent Terminal.md",
     "01 Projects/Hermes Multi-Agent Terminal",
